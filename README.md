@@ -1,4 +1,4 @@
-# Hi, I'm Ivan
+# Hi, I'm Ivan Dyankov
 
 Software engineer. I build AI-assisted development workflows with Claude Code.
 
