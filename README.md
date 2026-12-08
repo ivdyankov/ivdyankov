@@ -1,6 +1,8 @@
 # Hi, I'm Ivan Dyankov
 
-Software engineer. I build AI-assisted development workflows with Claude Code.
+Software engineer by trade. 
+
+I build all kinds of apps and games and recently AI-assisted development workflows with Claude Code.
 
 ## Interests
 - **JavaScript / TypeScript:** Node.js, Bun and React.
